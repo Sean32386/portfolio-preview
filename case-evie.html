@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EVIE classroom assistant | Sean W. Seder, Ed.D.</title>
-<meta name="description" content="Case study of EVIE, an on-premise custom-built local LLM and classroom assistant, designed by Sean W. Seder, Ed.D. and in active use.">
+<title>EVIE 2.0 | Sean W. Seder, Ed.D.</title>
+<meta name="description" content="Case study of EVIE 2.0, a local private AI teaching assistant. Complete, demonstrated, and submitted to the Presidential AI Challenge.">
+<link rel="canonical" href="https://sean32386.github.io/portfolio-preview/case-evie.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sean32386.github.io/portfolio-preview/case-evie.html">
+<meta property="og:title" content="EVIE 2.0 | Sean W. Seder, Ed.D.">
+<meta property="og:description" content="Case study of EVIE 2.0, a local private AI teaching assistant. Complete, demonstrated, and submitted to the Presidential AI Challenge.">
+<meta property="og:image" content="https://sean32386.github.io/portfolio-preview/assets/headshot.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="EVIE 2.0 | Sean W. Seder, Ed.D.">
+<meta name="twitter:description" content="Case study of EVIE 2.0, a local private AI teaching assistant. Complete, demonstrated, and submitted to the Presidential AI Challenge.">
+<meta name="twitter:image" content="https://sean32386.github.io/portfolio-preview/assets/headshot.jpg">
+<meta name="theme-color" content="#1C1915">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -769,7 +781,8 @@ section[id], .case-hero { scroll-margin-top: 72px; }
       <a href="index.html#approach">Approach</a>
       <a href="index.html#plan">Plan</a>
       <a href="index.html#about">About</a>
-      <a href="Sean_Seder_Resume.pdf?v=20261214">Resume</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="Sean_Seder_Resume.pdf?v=20270101">Resume</a>
       <a class="nav-cta" href="https://www.linkedin.com/in/sean-seder-4b7b10126">LinkedIn</a>
     </nav>
     <nav class="mobile-panel" aria-label="Mobile">
@@ -777,7 +790,8 @@ section[id], .case-hero { scroll-margin-top: 72px; }
       <a href="index.html#approach">Approach</a>
       <a href="index.html#plan">Plan</a>
       <a href="index.html#about">About</a>
-      <a href="Sean_Seder_Resume.pdf?v=20261214">Resume</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="Sean_Seder_Resume.pdf?v=20270101">Resume</a>
       <a href="https://www.linkedin.com/in/sean-seder-4b7b10126">LinkedIn</a>
     </nav>
   </div>
@@ -786,14 +800,14 @@ section[id], .case-hero { scroll-margin-top: 72px; }
 <section class="case-hero">
   <div class="wrap">
     <a class="back" href="index.html#work"><svg viewBox="0 0 14 14" width="14" height="14" fill="none" aria-hidden="true"><path d="M11 7H3M7 3L3 7l4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to work</a>
-    <div class="kicker">Case study · In active use</div>
-    <h1>EVIE, an on-premise local LLM and classroom assistant</h1>
-    <p class="lede">An on-prem LLM classroom assistant, complete and in active use. I keep shipping updates so a class can get in-room answers without sending classroom audio to a cloud model.</p>
+    <div class="kicker">Case study · Presidential AI Challenge</div>
+    <h1>EVIE 2.0, a local private AI teaching assistant</h1>
+    <p class="lede">I built EVIE 2.0 as a local, private AI teaching assistant. It runs a local open-weight LLM, Qwen 2.5 32B in production, on an RTX 5090. I completed it, demonstrated it, and submitted it to the Presidential AI Challenge.</p>
     <div class="case-meta">
       <span><strong>Role.</strong> Designer and builder</span>
-      <span><strong>Users.</strong> In-room classroom use</span>
-      <span><strong>Status.</strong> Complete, in active use, with ongoing updates. 2025 to present</span>
-      <span><strong>Stack.</strong> Ollama, Qwen 2.5 32B, local speech pipeline</span>
+      <span><strong>Stack.</strong> Qwen 2.5 32B, RTX 5090, Open WebUI, Whisper</span>
+      <span><strong>Status.</strong> Complete, demonstrated, and submitted</span>
+      <span><strong>Track.</strong> Presidential AI Challenge, Educator Track</span>
     </div>
   </div>
 </section>
@@ -801,107 +815,49 @@ section[id], .case-hero { scroll-margin-top: 72px; }
   <div class="wrap">
     <div class="case-block">
       <h2>Problem</h2>
-      <p>High school AI class sessions need a voice assistant that can answer in the room. Sending classroom audio or student questions to a cloud model is the wrong default in that setting. EVIE, the Educational Virtual Intelligence Engine, is a single always-on rig: wake word, local speech to text, a local language model with a custom personality, spoken replies, a classroom display, and lighting that shows state.</p>
+      <p>Teachers need a private AI assistant that runs on local hardware and keeps student records out of the system. EVIE 2.0 is a local, private teaching assistant built for that constraint.</p>
     </div>
     <div class="case-block">
-      <h2>What I led</h2>
-      <p>I designed and built the system, chose a fully local inference path, and I keep shipping updates with Claude Code and GitHub. Key decisions: keep audio and generation on the machine, use a custom personality model with topic-redirection rules, and use a local retriever rather than a hosted vector database. Those choices favor privacy and a system I can operate and improve in a classroom.</p>
+      <h2>Build</h2>
+      <p>I designed and built EVIE 2.0. Production inference runs Qwen 2.5 32B, a local open-weight LLM, on an RTX 5090. Teachers reach the assistant through Open WebUI. Whisper handles speech to text, and the assistant replies with streaming text to speech. The design is FERPA-safe and stores no student records.</p>
+      <p>I built the EVIE Studio tool server. It generates Excel spreadsheets, and that tool is live. 70 automated tests pass.</p>
     </div>
     <div class="case-block wide">
-      <h2>What I delivered</h2>
-      <p>The documented pipeline is orchestrated by a listener script. After a wake word or a hotkey, audio is recorded until a silence gate, transcribed, and routed to teacher-assist phrases, memory commands, a local joke bank, or a general query. The general path may attach retrieved local notes. Ollama generates a reply. A local text-to-speech service speaks it. The display and lights follow listening, thinking, and speaking states. Memory and daily transcripts are stored in two separate local SQLite databases.</p>
-      <div class="arch"><svg viewBox="0 0 1040 430" width="100%" role="img" aria-labelledby="archTitle archDesc">
-  <title id="archTitle">EVIE architecture. Voice pipeline on a classroom workstation, with expansion paths marked for camera vision and a larger curriculum corpus.</title>
-  <desc id="archDesc">Hardware on the left: microphone, speaker, classroom display, Nanoleaf lights, and a local workstation. Software flow: wake word, speech to text, router, optional retrieval, local Ollama model, and text to speech. Camera vision and a larger curriculum corpus are marked as next build or expansion.</desc>
-  <rect x="8" y="8" width="1024" height="414" rx="16" fill="#FFFCF8" stroke="#E4DDD4"/>
-  <text x="28" y="36" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#8E5520" letter-spacing="0.12em">HARDWARE</text>
+      <h2>Stack</h2>
+      <p>EVIE 2.0 stays on the workstation. Speech, the model, spoken replies, and the Excel tool server run locally, and the system stores no student records.</p>
+      <div class="arch"><svg viewBox="0 0 1040 280" width="100%" role="img" aria-labelledby="archTitle archDesc">
+  <title id="archTitle">EVIE 2.0 architecture. A local RTX 5090 workstation with Open WebUI, Whisper, Qwen 2.5 32B, streaming text to speech, and EVIE Studio.</title>
+  <desc id="archDesc">An RTX 5090 workstation runs Open WebUI, Whisper speech to text, Qwen 2.5 32B, streaming text to speech, and the EVIE Studio tool server for Excel spreadsheets. No student records are stored.</desc>
+  <rect x="8" y="8" width="1024" height="264" rx="16" fill="#FFFCF8" stroke="#E4DDD4"/>
+  <text x="28" y="36" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#8E5520" letter-spacing="0.12em">LOCAL WORKSTATION</text>
   <g font-family="Source Sans 3, sans-serif" font-size="13" font-weight="600" fill="#1C1915">
-    <rect x="28" y="52" width="150" height="44" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
-    <text x="103" y="79" text-anchor="middle">Jabra mic</text>
-    <rect x="28" y="108" width="150" height="44" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
-    <text x="103" y="135" text-anchor="middle">Jabra speaker</text>
-    <rect x="28" y="164" width="150" height="44" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
-    <text x="103" y="191" text-anchor="middle">Classroom display</text>
-    <rect x="28" y="220" width="150" height="44" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
-    <text x="103" y="247" text-anchor="middle">Nanoleaf lights</text>
-    <rect x="28" y="276" width="150" height="56" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
-    <text x="103" y="298" text-anchor="middle">Workstation</text>
-    <text x="103" y="316" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">RTX 5090, local</text>
-    <rect x="28" y="344" width="150" height="44" rx="8" fill="#FFFCF8" stroke="#C4A574" stroke-dasharray="5 4"/>
-    <text x="103" y="362" text-anchor="middle" fill="#8E5520">OAK cameras</text>
-    <text x="103" y="378" text-anchor="middle" font-size="11" font-weight="500" fill="#8E5520">Next build</text>
+    <rect x="28" y="52" width="180" height="64" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
+    <text x="118" y="78" text-anchor="middle">RTX 5090</text>
+    <text x="118" y="98" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">local inference</text>
+    <rect x="230" y="52" width="180" height="64" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
+    <text x="320" y="90" text-anchor="middle">Open WebUI</text>
+    <rect x="432" y="52" width="180" height="64" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
+    <text x="522" y="78" text-anchor="middle">Whisper</text>
+    <text x="522" y="98" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">speech to text</text>
+    <rect x="634" y="52" width="180" height="64" rx="8" fill="#F3E4D2" stroke="#C4A574"/>
+    <text x="724" y="78" text-anchor="middle">Qwen 2.5 32B</text>
+    <text x="724" y="98" text-anchor="middle" font-size="11" font-weight="500" fill="#8E5520">production model</text>
+    <rect x="836" y="52" width="170" height="64" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
+    <text x="921" y="78" text-anchor="middle">Streaming TTS</text>
+    <text x="921" y="98" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">spoken replies</text>
+    <rect x="230" y="148" width="280" height="64" rx="8" fill="#F3E4D2" stroke="#C4A574"/>
+    <text x="370" y="174" text-anchor="middle">EVIE Studio</text>
+    <text x="370" y="194" text-anchor="middle" font-size="11" font-weight="500" fill="#8E5520">Excel spreadsheets, live</text>
+    <rect x="530" y="148" width="280" height="64" rx="8" fill="#F7F3EC" stroke="#E4DDD4"/>
+    <text x="670" y="174" text-anchor="middle">FERPA-safe design</text>
+    <text x="670" y="194" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">no student records</text>
   </g>
-  <text x="220" y="36" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#8E5520" letter-spacing="0.12em">DOCUMENTED PIPELINE</text>
-  <g font-family="Source Sans 3, sans-serif" font-size="13" font-weight="600" fill="#1C1915">
-    <rect x="220" y="52" width="170" height="52" rx="8" fill="#F3E4D2" stroke="#C4A574"/>
-    <text x="305" y="83" text-anchor="middle">openWakeWord</text>
-    <rect x="420" y="52" width="170" height="52" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="505" y="75" text-anchor="middle">Speech to text</text>
-    <text x="505" y="93" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">default: openai-whisper</text>
-    <rect x="620" y="52" width="190" height="52" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="715" y="75" text-anchor="middle">Router</text>
-    <text x="715" y="93" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">evie_always_on.py</text>
-    <rect x="840" y="52" width="170" height="52" rx="8" fill="#F3E4D2" stroke="#C4A574"/>
-    <text x="925" y="75" text-anchor="middle">Ollama, local</text>
-    <text x="925" y="93" text-anchor="middle" font-size="11" font-weight="500" fill="#8E5520">Qwen 2.5 32B</text>
-    <rect x="840" y="140" width="170" height="52" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="925" y="163" text-anchor="middle">Local XTTS</text>
-    <text x="925" y="181" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">custom voice, on machine</text>
-  </g>
-  <g fill="none" stroke="#B56E32" stroke-width="1.5">
-    <path d="M178 74 H220"/>
-    <path d="M390 78 H420"/>
-    <path d="M590 78 H620"/>
-    <path d="M810 78 H840"/>
-    <path d="M925 104 V140"/>
-  </g>
-  <text x="220" y="160" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#8E5520" letter-spacing="0.12em">ROUTER PATHS AND MEMORY</text>
-  <g font-family="Source Sans 3, sans-serif" font-size="13" font-weight="600" fill="#1C1915">
-    <rect x="220" y="176" width="150" height="40" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="295" y="201" text-anchor="middle">Teacher assist</text>
-    <rect x="384" y="176" width="150" height="40" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="459" y="201" text-anchor="middle">Memory commands</text>
-    <rect x="548" y="176" width="150" height="40" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="623" y="201" text-anchor="middle">Local joke bank</text>
-    <rect x="712" y="176" width="110" height="40" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="767" y="201" text-anchor="middle">General query</text>
-    <rect x="220" y="240" width="200" height="52" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="320" y="262" text-anchor="middle">SQLite memory (FTS5)</text>
-    <text x="320" y="280" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">separate sessions database</text>
-    <rect x="440" y="240" width="220" height="52" rx="8" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="550" y="262" text-anchor="middle">Retriever, on CPU</text>
-    <text x="550" y="280" text-anchor="middle" font-size="11" font-weight="500" fill="#5A544C">all-MiniLM-L6-v2 cosine</text>
-    <rect x="680" y="240" width="200" height="52" rx="8" fill="#FFFCF8" stroke="#C4A574" stroke-dasharray="5 4"/>
-    <text x="780" y="262" text-anchor="middle" fill="#8E5520">Curriculum corpus</text>
-    <text x="780" y="280" text-anchor="middle" font-size="11" font-weight="500" fill="#8E5520">Expansion path</text>
-  </g>
-  <g font-family="Source Sans 3, sans-serif" font-size="12" fill="#5A544C">
-    <rect x="220" y="396" width="14" height="14" rx="3" fill="#FFFCF8" stroke="#E4DDD4"/>
-    <text x="240" y="407">In the current system</text>
-    <rect x="430" y="396" width="14" height="14" rx="3" fill="#FFFCF8" stroke="#C4A574" stroke-dasharray="4 3"/>
-    <text x="450" y="407">Next build or expansion</text>
-    <text x="680" y="407">Lights: green listening, purple thinking, cyan speaking.</text>
-  </g>
+  <text x="28" y="246" font-family="Source Sans 3, sans-serif" font-size="12" fill="#5A544C">70 automated tests pass. The model is local and open-weight. Inference stays on the machine.</text>
 </svg></div>
-      <p>Lights show green when listening, purple when thinking, and cyan when speaking. Safety rules live in the model system prompt, keeping the stack fully on-premise. The documented default for speech to text is openai-whisper; a faster-whisper option also exists.</p>
-      <div class="split">
-        <div class="panel">
-          <h3>In the current system</h3>
-          <p>Wake word (custom openWakeWord model, with a transcription fallback), speech to text, local Ollama model (customized Qwen 2.5 32B), local text to speech, classroom GUI, Nanoleaf state lighting, SQLite memory and sessions, and a CPU retriever over local text.</p>
-        </div>
-        <div class="panel">
-          <h3>Next build and expansion</h3>
-          <p>OAK camera vision, bilingual tutoring, and a larger curriculum corpus.</p>
-        </div>
-      </div>
     </div>
     <div class="case-block">
-      <h2>Results</h2>
-      <p>EVIE is complete, in active use, and continually updated. The in-room loop (wake word, speech to text, local language model, spoken replies, display, and lights) stays on the machine.</p>
-    </div>
-    <div class="case-block">
-      <h2>Next steps</h2>
-      <p>Expand the curriculum corpus, add camera vision and bilingual tutoring, and run a short, repeatable evaluation with fixed prompts and timed turns.</p>
+      <h2>Outcome</h2>
+      <p>EVIE 2.0 is complete, demonstrated, and submitted to the Presidential AI Challenge, Educator Track. The EVIE Studio Excel tool server is live, and 70 automated tests pass. The source code is private, so this page is the public record.</p>
     </div>
   </div>
 </section>
@@ -912,6 +868,7 @@ section[id], .case-hero { scroll-margin-top: 72px; }
       <span class="f-edd">Ed.D.</span>
     </div>
     <div class="f-meta">
+      <a href="https://github.com/Sean32386">GitHub</a>
       <a href="https://www.linkedin.com/in/sean-seder-4b7b10126">LinkedIn</a>
       <a href="mailto:sean32386@gmail.com">sean32386@gmail.com</a>
     </div>
